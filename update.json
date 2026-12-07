@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 21,
-    "latestVersionName": "3.0",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v3.0.apk",
-    "apkSha256": "4521878df6854d9fcf5d531944140fb99dc1a0949124bdb00fa49ba3218671e4",
-    "changelog": "v3.0\n- Apasă singur „No thanks” când recompensa e prea mică.\n- Închide corect și reclamele Fyber blocate."
+    "latestVersionCode": 22,
+    "latestVersionName": "3.1",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v3.1.apk",
+    "apkSha256": "151cfc9584c277ed8eb964acfd9a98ddb223329d3a64ae2764e1ecb6aa567cfa",
+    "changelog": "v3.1\n- Închide corect și reclamele AppLovin blocate.\n- Apasă singur „No thanks” când recompensa e prea mică."
   }
 }
