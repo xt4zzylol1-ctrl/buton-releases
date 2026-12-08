@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 23,
-    "latestVersionName": "3.2",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v3.2.apk",
-    "apkSha256": "0085d180fced7bb2a4c7adc8f5579346b096e1cd4c5eb1e273681ad17525e079",
-    "changelog": "v3.2\n- Închide mai bine reclamele AppLovin („Don't miss out”).\n- Închide corect reclamele AppLovin și Fyber blocate."
+    "latestVersionCode": 24,
+    "latestVersionName": "3.3",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v3.3.apk",
+    "apkSha256": "6cc05939064572d098b98521590a2617350d2153fcc5c346dd1e2b8a6308aa70",
+    "changelog": "v3.3\n- Închide mai repede reclamele: apasă direct butonul care a mers înainte.\n- După Google Play închide reclama imediat.\n- Nu mai încearcă ce n-a mers sau ce deschide magazinul."
   }
 }
