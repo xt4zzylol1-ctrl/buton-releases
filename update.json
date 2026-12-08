@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 25,
-    "latestVersionName": "3.4",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v3.4.apk",
-    "apkSha256": "7ea6f1a62eeb1650548a406b33835b896b9b99ea0231ee58d19a3ca14a3d0054",
-    "changelog": "v3.4\n- Nu mai apasă pe „Earn more” și închide fereastra lui.\n- Închide mai repede reclamele (apasă direct butonul care a mers, imediat după Google Play)."
+    "latestVersionCode": 26,
+    "latestVersionName": "3.5",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v3.5.apk",
+    "apkSha256": "38619d6420f87b9853eee29f6ca92343ea98c3f3acdefc6780fe43412867db8b",
+    "changelog": "v3.5\n- Te anunță cu o notificare când apare o versiune nouă (verifică la fiecare 30 de minute și când deblochezi telefonul).\n- Dacă notificările sunt oprite, aplicația îți arată cum să le pornești."
   }
 }
