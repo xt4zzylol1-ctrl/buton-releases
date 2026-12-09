@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 28,
-    "latestVersionName": "3.7",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v3.7.apk",
-    "apkSha256": "7037b2658bb566e5f35a134239cc10dcdce2908c361ae1b8ef8620320c1d2691",
-    "changelog": "v3.7\n- Reclamele AppLovin: caută X-ul întâi lângă locul unde a mers înainte, nu mai deschide magazinul degeaba.\n- La rețelele unde știe butonul de închidere nu mai atinge la nimereală în primele 2 minute.\n- Trimiterea diagnozei reîncearcă singură când pică."
+    "latestVersionCode": 29,
+    "latestVersionName": "3.8",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v3.8.apk",
+    "apkSha256": "e55cddb03328deb9cd4f950c9257f7360c1491b608c71f4bedb66d0fda6966ed",
+    "changelog": "v3.8\n- În reclame țintele nu mai apasă: închide Vânătorul, care caută X-ul pe o zonă mai mare a ecranului (se poate reporni din app).\n- Apasă butonul de închidere imediat ce apare, dacă l-a mai folosit înainte (ex. reclama AliExpress/Fyber).\n- Apasă direct butonul real, nu marginea lui."
   }
 }
