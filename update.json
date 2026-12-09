@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 29,
-    "latestVersionName": "3.8",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v3.8.apk",
-    "apkSha256": "e55cddb03328deb9cd4f950c9257f7360c1491b608c71f4bedb66d0fda6966ed",
-    "changelog": "v3.8\n- În reclame țintele nu mai apasă: închide Vânătorul, care caută X-ul pe o zonă mai mare a ecranului (se poate reporni din app).\n- Apasă butonul de închidere imediat ce apare, dacă l-a mai folosit înainte (ex. reclama AliExpress/Fyber).\n- Apasă direct butonul real, nu marginea lui."
+    "latestVersionCode": 30,
+    "latestVersionName": "3.9",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v3.9.apk",
+    "apkSha256": "cdfeaf2785e9cf279787b8f5ee94b950ca6fefe78102f3fee14373236ed224cd",
+    "changelog": "v3.9\n- Apasă Înapoi când reclama pare terminată și nu găsește X-ul.\n- SentinelX: apasă Done; când scanarea expiră, deschide Sentinel și apasă Rescan.\n- Auto Explore: dacă bulina e gri, apasă butonul ca să rămână pornit.\n- Comutatoare noi în cardul Vânător."
   }
 }
