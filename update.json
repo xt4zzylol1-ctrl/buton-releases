@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 26,
-    "latestVersionName": "3.5",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v3.5.apk",
-    "apkSha256": "38619d6420f87b9853eee29f6ca92343ea98c3f3acdefc6780fe43412867db8b",
-    "changelog": "v3.5\n- Te anunță cu o notificare când apare o versiune nouă (verifică la fiecare 30 de minute și când deblochezi telefonul).\n- Dacă notificările sunt oprite, aplicația îți arată cum să le pornești."
+    "latestVersionCode": 28,
+    "latestVersionName": "3.7",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v3.7.apk",
+    "apkSha256": "7037b2658bb566e5f35a134239cc10dcdce2908c361ae1b8ef8620320c1d2691",
+    "changelog": "v3.7\n- Reclamele AppLovin: caută X-ul întâi lângă locul unde a mers înainte, nu mai deschide magazinul degeaba.\n- La rețelele unde știe butonul de închidere nu mai atinge la nimereală în primele 2 minute.\n- Trimiterea diagnozei reîncearcă singură când pică."
   }
 }
