@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 34,
-    "latestVersionName": "4.3",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v4.3.apk",
-    "apkSha256": "892ddd13a051b93af01c433e3d1b95abe3f391b742273d553b576d147e4444b6",
-    "changelog": "v4.3\n- Auto Explore: Buton recunoaște butonul pe imaginea hărții și îl apasă când bulina e gri.\n- Nu apasă pe butoanele tale plutitoare (Înapoi), ci pe partea liberă a butonului.\n- SentinelX: când bara de sub Sentinel e goală, deschide Sentinel, apasă Rescan, apoi Done."
+    "latestVersionCode": 36,
+    "latestVersionName": "4.5",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v4.5.apk",
+    "apkSha256": "24924a19a834361be91c65298ca1c013f504f4bf08ee95519dcd9d4ae304ebc7",
+    "changelog": "v4.5\n- Butonul rotund (fost X3) e acum BUTON PORNIT/OPRIT: pornește sau oprește tot, ca în meniu.\n- La „Background Rewards” apasă Collect.\n- Verifică Auto Explore imediat ce intri în joc, apoi la 10 secunde."
   }
 }
