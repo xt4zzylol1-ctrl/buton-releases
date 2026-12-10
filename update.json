@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 39,
-    "latestVersionName": "4.8",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v4.8.apk",
-    "apkSha256": "a07eb80627a9e57af66a55d5051759575f16115ee050a13b92419e3d9ff958df",
-    "changelog": "v4.8\n- SentinelX, Auto Explore și celelalte ajutoare merg doar în joc, nu și în alte aplicații (ex. Claude).\n- Paza păzește doar jocul."
+    "latestVersionCode": 40,
+    "latestVersionName": "4.9",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v4.9.apk",
+    "apkSha256": "081089104a3ba64af93d8e9693ad185bf66886051ed646cf82f4baaaef2ad02f",
+    "changelog": "v4.9\n- SentinelX: când bara e goală, Buton pornește NFC, deschide Sentinel, scanează (Rescan), apasă Done și apoi oprește NFC la loc.\n- NFC nu rămâne niciodată pornit de Buton mai mult de 3 minute."
   }
 }
