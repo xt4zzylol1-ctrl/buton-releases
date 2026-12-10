@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 37,
-    "latestVersionName": "4.6",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v4.6.apk",
-    "apkSha256": "86eeb0ab892fc9c6857b4ca8eb172fa8172ea27767fd018f7b1896f0927b35e3",
-    "changelog": "v4.6\n- SentinelX: dacă NFC e oprit, nu mai deschide Sentinel singur timp de o oră (fără buclă).\n- Dacă ecranul „Ready to scan” stă deschis 60 s fără scanare, îl închide și reîncearcă abia peste o oră.\n- Deschide Sentinel singur cel mult o dată la 10 minute."
+    "latestVersionCode": 38,
+    "latestVersionName": "4.7",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v4.7.apk",
+    "apkSha256": "5467c9b4fbaa4c07c2a315013f009a8cf986e469b1416a353fb290ae0436498c",
+    "changelog": "v4.7\n- În reclame, bula BUTON PORNIT se mută sus la mijloc, ca să nu acopere X-ul din colțuri.\n- Caută X-ul și în colțurile de jos; când dispare numărătoarea din colț, apasă acolo.\n- Reclamele care dispar în 1–2 secunde nu mai intră în Statistici."
   }
 }
