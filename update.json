@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 41,
-    "latestVersionName": "5.0",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v5.0.apk",
-    "apkSha256": "81bba5c2e6ce14975fb1371aca82b01ecf6d7b1a8e90181d7ec73235fa029e56",
-    "changelog": "v5.0\n- SentinelX: nu mai atinge niciodată în altă aplicație, doar când jocul e în față.\n- Dacă ieși din joc în timpul încercării, nu se mai socotește greșeală, iar după 1 oră reîncearcă singur."
+    "latestVersionCode": 42,
+    "latestVersionName": "5.1",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v5.1.apk",
+    "apkSha256": "7e24ae7015fe74513a687360a8cc44409f1ce00c2dd3956f45d89b7c550fddfc",
+    "changelog": "v5.1\n- Butonul PORNIT nu se mai mută sus în reclame. Dacă X-ul e sub el, Buton apasă prin el.\n- Apasă singur Resume după reclamă.\n- Reclamele blocate: Înapoi de la 35 s, apoi o atingere la mijloc, Google Play și X, reîncercat la câteva secunde.\n- Nu mai apasă pe numărătoarea din colț; apasă imediat ce dispare.\n- Învață din atingerile tale: dacă tu închizi reclama, ține minte unde ai apăsat."
   }
 }
