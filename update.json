@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 33,
-    "latestVersionName": "4.2",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v4.2.apk",
-    "apkSha256": "1ba17c9626f938290ed8b18608490ff83e2717f772c4613c45dc9e0af66dc01e",
-    "changelog": "v4.2\n- Card „Acum”: vezi ce face Buton chiar acum.\n- Statistici: azi și pe fiecare rețea de reclame, plus timpul economisit (estimat).\n- Jurnal colorat, cu filtre (Toate / Reclame / Probleme).\n- Buton „Schimbă jocul păzit”.\n- AppLovin: după 2 Înapoi care nu merg, apasă locul unde X-ul a mers înainte.\n- Dacă Înapoi iese din joc, jocul se redeschide singur.\n- Ora ultimei verificări de actualizări și a ultimei diagnoze."
+    "latestVersionCode": 34,
+    "latestVersionName": "4.3",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v4.3.apk",
+    "apkSha256": "892ddd13a051b93af01c433e3d1b95abe3f391b742273d553b576d147e4444b6",
+    "changelog": "v4.3\n- Auto Explore: Buton recunoaște butonul pe imaginea hărții și îl apasă când bulina e gri.\n- Nu apasă pe butoanele tale plutitoare (Înapoi), ci pe partea liberă a butonului.\n- SentinelX: când bara de sub Sentinel e goală, deschide Sentinel, apasă Rescan, apoi Done."
   }
 }
