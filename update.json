@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 38,
-    "latestVersionName": "4.7",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v4.7.apk",
-    "apkSha256": "5467c9b4fbaa4c07c2a315013f009a8cf986e469b1416a353fb290ae0436498c",
-    "changelog": "v4.7\n- În reclame, bula BUTON PORNIT se mută sus la mijloc, ca să nu acopere X-ul din colțuri.\n- Caută X-ul și în colțurile de jos; când dispare numărătoarea din colț, apasă acolo.\n- Reclamele care dispar în 1–2 secunde nu mai intră în Statistici."
+    "latestVersionCode": 39,
+    "latestVersionName": "4.8",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v4.8.apk",
+    "apkSha256": "a07eb80627a9e57af66a55d5051759575f16115ee050a13b92419e3d9ff958df",
+    "changelog": "v4.8\n- SentinelX, Auto Explore și celelalte ajutoare merg doar în joc, nu și în alte aplicații (ex. Claude).\n- Paza păzește doar jocul."
   }
 }
