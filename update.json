@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 42,
-    "latestVersionName": "5.1",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v5.1.apk",
-    "apkSha256": "7e24ae7015fe74513a687360a8cc44409f1ce00c2dd3956f45d89b7c550fddfc",
-    "changelog": "v5.1\n- Butonul PORNIT nu se mai mută sus în reclame. Dacă X-ul e sub el, Buton apasă prin el.\n- Apasă singur Resume după reclamă.\n- Reclamele blocate: Înapoi de la 35 s, apoi o atingere la mijloc, Google Play și X, reîncercat la câteva secunde.\n- Nu mai apasă pe numărătoarea din colț; apasă imediat ce dispare.\n- Învață din atingerile tale: dacă tu închizi reclama, ține minte unde ai apăsat."
+    "latestVersionCode": 43,
+    "latestVersionName": "5.2",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v5.2.apk",
+    "apkSha256": "1dc634a687feaa412a4e9007a53ab56f9bfbf9b9cde6349404410b7b0e6f459e",
+    "changelog": "v5.2\n- Bara de jos a reclamei: când trece de un sfert și se face mai închisă, apasă Înapoi (fără să mai aștepte X-ul).\n- Text discret, semi-transparent, sus la mijloc, cu ce face Buton în timpul reclamei.\n- „Ready to collect”: apasă butonul din dreapta, apoi Collect, apoi închide fereastra."
   }
 }
