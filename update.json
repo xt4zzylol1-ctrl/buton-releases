@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 40,
-    "latestVersionName": "4.9",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v4.9.apk",
-    "apkSha256": "081089104a3ba64af93d8e9693ad185bf66886051ed646cf82f4baaaef2ad02f",
-    "changelog": "v4.9\n- SentinelX: când bara e goală, Buton pornește NFC, deschide Sentinel, scanează (Rescan), apasă Done și apoi oprește NFC la loc.\n- NFC nu rămâne niciodată pornit de Buton mai mult de 3 minute."
+    "latestVersionCode": 41,
+    "latestVersionName": "5.0",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v5.0.apk",
+    "apkSha256": "81bba5c2e6ce14975fb1371aca82b01ecf6d7b1a8e90181d7ec73235fa029e56",
+    "changelog": "v5.0\n- SentinelX: nu mai atinge niciodată în altă aplicație, doar când jocul e în față.\n- Dacă ieși din joc în timpul încercării, nu se mai socotește greșeală, iar după 1 oră reîncearcă singur."
   }
 }
