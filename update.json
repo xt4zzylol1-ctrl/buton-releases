@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 32,
-    "latestVersionName": "4.1",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v4.1.apk",
-    "apkSha256": "f683fb33740052dcb332ebb7f2b65e1276c43e3fbcbfa44d58a7c76c925da59f",
-    "changelog": "v4.1\n- Nu mai uită care e jocul (după amprentă sau alte aplicații peste joc).\n- Timpul reclamelor nu mai crește cu ecranul stins.\n- Reparat un posibil crash la poze.\n- SentinelX: Rescan cel mult o dată pe minut.\n- Diagnoza trimite doar ce e nou.\n- Comutatoarele din aplicație urmează X3.\n- AppLovin: atinge corect în afara bulei „Don't miss out”."
+    "latestVersionCode": 33,
+    "latestVersionName": "4.2",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v4.2.apk",
+    "apkSha256": "1ba17c9626f938290ed8b18608490ff83e2717f772c4613c45dc9e0af66dc01e",
+    "changelog": "v4.2\n- Card „Acum”: vezi ce face Buton chiar acum.\n- Statistici: azi și pe fiecare rețea de reclame, plus timpul economisit (estimat).\n- Jurnal colorat, cu filtre (Toate / Reclame / Probleme).\n- Buton „Schimbă jocul păzit”.\n- AppLovin: după 2 Înapoi care nu merg, apasă locul unde X-ul a mers înainte.\n- Dacă Înapoi iese din joc, jocul se redeschide singur.\n- Ora ultimei verificări de actualizări și a ultimei diagnoze."
   }
 }
