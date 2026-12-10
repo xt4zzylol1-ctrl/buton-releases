@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 30,
-    "latestVersionName": "3.9",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v3.9.apk",
-    "apkSha256": "cdfeaf2785e9cf279787b8f5ee94b950ca6fefe78102f3fee14373236ed224cd",
-    "changelog": "v3.9\n- Apasă Înapoi când reclama pare terminată și nu găsește X-ul.\n- SentinelX: apasă Done; când scanarea expiră, deschide Sentinel și apasă Rescan.\n- Auto Explore: dacă bulina e gri, apasă butonul ca să rămână pornit.\n- Comutatoare noi în cardul Vânător."
+    "latestVersionCode": 32,
+    "latestVersionName": "4.1",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v4.1.apk",
+    "apkSha256": "f683fb33740052dcb332ebb7f2b65e1276c43e3fbcbfa44d58a7c76c925da59f",
+    "changelog": "v4.1\n- Nu mai uită care e jocul (după amprentă sau alte aplicații peste joc).\n- Timpul reclamelor nu mai crește cu ecranul stins.\n- Reparat un posibil crash la poze.\n- SentinelX: Rescan cel mult o dată pe minut.\n- Diagnoza trimite doar ce e nou.\n- Comutatoarele din aplicație urmează X3.\n- AppLovin: atinge corect în afara bulei „Don't miss out”."
   }
 }
