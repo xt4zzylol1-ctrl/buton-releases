@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 45,
-    "latestVersionName": "5.4",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v5.4.apk",
-    "apkSha256": "5a65193fd46539cb0f6a8b7bdce94901de6e585e56fec6ed7b778aa833922925",
-    "changelog": "v5.4\n- Auto Explore: recunoaște din nou harta (nu o mai rata din cauza drumurilor din spate) și verifică la câteva secunde; dacă e gri îl apasă.\n- Reclamele lungi (Don't miss out, RAID): închide jocul de tot, îl redeschide și pornește Auto Explore.\n- Bara de jos plină: apasă Înapoi.\n- Târnăcopul încărcat care nu minează: îl apasă.\n- Ready to Collect de pe hartă: apasă butonul din dreapta, apoi Collect."
+    "latestVersionCode": 46,
+    "latestVersionName": "5.5",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v5.5.apk",
+    "apkSha256": "48e6a614b97381111f4103fc927a0d002f9682b086ac0c3085b6a73164c89901",
+    "changelog": "v5.5\n- Învață de la tine: când închizi o reclamă cu Înapoi (butoanele plutitoare sau bara de jos), ține minte după câte secunde și data viitoare încearcă Înapoi de atunci.\n- Învață și din reclamele închise mai devreme de alt fel: încearcă Înapoi tot mai devreme la fiecare tip de reclamă."
   }
 }
