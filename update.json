@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 49,
-    "latestVersionName": "5.8",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v5.8.apk",
-    "apkSha256": "eb76f30f53b8c67450ccb4a20ef4346802398607982c5d1b944e0cfa194a1bdd",
-    "changelog": "v5.8\n- Auto Explore: Buton credea că pe hartă e deschisă o fereastră și nu verifica deloc butonul. Reparat: acum îl apasă când e gri, și după repornirea jocului.\n- SentinelX nu mai confundă dala de pe hartă cu fereastra Sentinel."
+    "latestVersionCode": 50,
+    "latestVersionName": "5.9",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v5.9.apk",
+    "apkSha256": "08df26148bffb2277771c1074583deca1caad175f3aad70154bc9ca1ae099721",
+    "changelog": "v5.9\n- Auto Explore: nu mai apasă de două ori la rând (a doua apăsare îl oprea). Apasă doar dacă e gri de cel puțin 2 secunde și nu mai des de o dată la 45 de secunde."
   }
 }
