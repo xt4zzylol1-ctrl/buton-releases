@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 47,
-    "latestVersionName": "5.6",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v5.6.apk",
-    "apkSha256": "bd16e035be28814c545dbaf8af8d488167d2425d98b17f2bf2b4ffaa327537bb",
-    "changelog": "v5.6\n- Reclamele AppLovin nu mai sunt pierdute din vedere la început (unele rulau fără Buton).\n- Jocul păzit rămâne XYO chiar dacă deschizi WhatsApp, Messenger sau alte aplicații.\n- După Resume verifică Auto Explore în 1–2 secunde."
+    "latestVersionCode": 48,
+    "latestVersionName": "5.7",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v5.7.apk",
+    "apkSha256": "51fa5789a0309167c9775f480066b2d5ee9bb659c15b2fa3b1dd0991b0b11302",
+    "changelog": "v5.7\n- Buton plutitor verde „UPDATE”: îl apeși și caută și instalează direct ultima versiune. Îl poți muta trăgând de el.\n- Include reparațiile din 5.6."
   }
 }
