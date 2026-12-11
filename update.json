@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 44,
-    "latestVersionName": "5.3",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v5.3.apk",
-    "apkSha256": "06aa0d0890a9886850282e0ef40ab33fff937201a04528f97407b84cf9578af5",
-    "changelog": "v5.3\n- Resume se apasă imediat după reclamă (înainte Buton credea că reclama încă rulează pe ecranul cu Resume).\n- Înapoi la fiecare 5 secunde de la 30 s, alternat cu X, Google Play și celelalte încercări.\n- Butonul de închidere al reclamei e apăsat de la 30 s, fără să mai aștepte."
+    "latestVersionCode": 45,
+    "latestVersionName": "5.4",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v5.4.apk",
+    "apkSha256": "5a65193fd46539cb0f6a8b7bdce94901de6e585e56fec6ed7b778aa833922925",
+    "changelog": "v5.4\n- Auto Explore: recunoaște din nou harta (nu o mai rata din cauza drumurilor din spate) și verifică la câteva secunde; dacă e gri îl apasă.\n- Reclamele lungi (Don't miss out, RAID): închide jocul de tot, îl redeschide și pornește Auto Explore.\n- Bara de jos plină: apasă Înapoi.\n- Târnăcopul încărcat care nu minează: îl apasă.\n- Ready to Collect de pe hartă: apasă butonul din dreapta, apoi Collect."
   }
 }
