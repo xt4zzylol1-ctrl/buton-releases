@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 71,
-    "latestVersionName": "8.0",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.0.apk",
-    "apkSha256": "2e6d394035fbd3747f36131e310c61e7387ea015fd4d426293ce5fb19521b85f",
-    "changelog": "v8.0\n- Fyber/Mintegral (AliExpress etc.): când apare X-ul, apasă Înapoi după 1.5 s (și la 3 s), apoi X-ul dacă e nevoie. Înapoi o închidea mereu, X-ul apăsat imediat nu.\n- Conține tot din 7.9 (repornirea închide doar jocul)."
+    "latestVersionCode": 72,
+    "latestVersionName": "8.1",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.1.apk",
+    "apkSha256": "0d803b697ba4aa02cfe544281a075f59ca0c53796a82abf223de4b16dcecdfc5",
+    "changelog": "v8.1\n- Reclamele BidMachine (și altele unde atingerile la nimereală deschid magazinul): nu mai atinge la nimereală; doar locul care a mers înainte, și abia de la secunda la care a mers.\n- Târnăcop: dacă apăsarea nu aduce nimic, așteaptă 45 s; după 3 încercări fără efect, pauză 3 minute.\n- Conține tot din 8.0."
   }
 }
