@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 72,
-    "latestVersionName": "8.1",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.1.apk",
-    "apkSha256": "0d803b697ba4aa02cfe544281a075f59ca0c53796a82abf223de4b16dcecdfc5",
-    "changelog": "v8.1\n- Reclamele BidMachine (și altele unde atingerile la nimereală deschid magazinul): nu mai atinge la nimereală; doar locul care a mers înainte, și abia de la secunda la care a mers.\n- Târnăcop: dacă apăsarea nu aduce nimic, așteaptă 45 s; după 3 încercări fără efect, pauză 3 minute.\n- Conține tot din 8.0."
+    "latestVersionCode": 73,
+    "latestVersionName": "8.2",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.2.apk",
+    "apkSha256": "92ef71a9573d540752866de36df06556eea383d3bf32f170049d138113a8798b",
+    "changelog": "v8.2\n- BidMachine: locul care a închis reclama înainte (dreapta-sus) e reîncercat la câteva secunde de la ~64 s, înainte de repornirea de la 120 s, ca să nu se piardă recompensa.\n- Conține tot din 8.1."
   }
 }
