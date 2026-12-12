@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 67,
-    "latestVersionName": "7.6",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.6.apk",
-    "apkSha256": "7adc7a481dbb20d7963487ab2323d9844913c6842b288c613859da5c1d563e2b",
-    "changelog": "v7.6\n- Când jocul arată limita zilnică („This limit helps minimize overly redundant data”), Buton apasă OK și oprește puzzle-urile până mâine la 00:05.\n- Conține tot din 7.5 (UPDATE apasă singur, redeschide aplicația) și 7.4."
+    "latestVersionCode": 68,
+    "latestVersionName": "7.7",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.7.apk",
+    "apkSha256": "0f52f933711867b2ba17adf8e38524602f70251448beb8f2ebae26868ae16bcf",
+    "changelog": "v7.7\n- Panou alb pe tot ecranul cu X (ca la AliExpress): apasă Înapoi imediat (încă o dată după 5 s dacă e nevoie).\n- Dacă Buton repornește în timpul unei reclame (de ex. la actualizare), continuă să o urmărească și o închide.\n- Conține tot din 7.6 (limita zilnică), 7.5 (UPDATE singur) și 7.4."
   }
 }
