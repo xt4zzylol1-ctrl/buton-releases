@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 57,
-    "latestVersionName": "6.6",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.6.apk",
-    "apkSha256": "e7067d3f0dad289f98b3a92aa87d0f0ef37abb4a47246ff16438097e14009112",
-    "changelog": "v6.6\n- SentinelX: după scanare NFC-ul se oprește singur imediat (și dacă l-ai pornit tu), ca să nu mai citească încontinuu cardul de pe spate. Înainte Buton apăsa iconița NFC din bara de sus în loc de butonul din setări rapide.\n- Târnăcop: când se umple și jocul nu minează singur în ~1 secundă, Buton îl apasă imediat.\n- Textul discret de sus apare și în afara reclamelor (ce face și ce apasă Buton), cu cronometru până pornesc puzzle-urile."
+    "latestVersionCode": 58,
+    "latestVersionName": "6.7",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.7.apk",
+    "apkSha256": "a4e364fbfb274ef6c4466a106e029b80c4c876c661f2e9d16bf6a7de1dc29427",
+    "changelog": "v6.7\n- În aplicație, cardul Vânător: comutator „Puzzle-uri automate” și două timpi reglabili cu − / +: după cât timp pe loc apasă pătratul albastru (implicit 2 min) și după cât timp de la apariția puzzle-ului începe rezolvarea (implicit 1 s).\n- Textul de sus arată și „încep rezolvarea în N s”."
   }
 }
