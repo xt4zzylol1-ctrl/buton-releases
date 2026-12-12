@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 62,
-    "latestVersionName": "7.1",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.1.apk",
-    "apkSha256": "6caf7af41211971fc933d9274c7d8de6bcacc69c247d2453c5434869b446d9d8",
-    "changelog": "v7.1\n- Fyber: bara de jos nu mai declanșează Înapoi la nesfârșit (Înapoi acolo nu merge până la ~30 s). Regula cu bara: o singură încercare pe reclamă și deloc la rețelele unde n-a mers niciodată.\n- Înapoi: cel mult 3 încercări ratate pe reclamă, apoi încearcă altceva.\n- SentinelX: dacă scanarea e încă activă, nu mai deschide fereastra la 20 min, ci la 20, apoi 40, apoi 60 min.\n- Conține tot din 7.0."
+    "latestVersionCode": 63,
+    "latestVersionName": "7.2",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.2.apk",
+    "apkSha256": "74e89bde0fbfb14210bf61a5aa2a794d96626e1972ce95debcab61ba7f17b80b",
+    "changelog": "v7.2\n- Repornirea „din prima” la reclamele lungi nu mai lovește reclame AppLovin normale: o reclamă e recunoscută după aspect doar dacă a fost repornită de 2 ori, iar dacă o reclamă cu același aspect se închide normal, Buton uită aspectul.\n- Conține tot din 7.1 și 7.0."
   }
 }
