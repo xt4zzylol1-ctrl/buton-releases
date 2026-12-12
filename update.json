@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 50,
-    "latestVersionName": "5.9",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v5.9.apk",
-    "apkSha256": "08df26148bffb2277771c1074583deca1caad175f3aad70154bc9ca1ae099721",
-    "changelog": "v5.9\n- Auto Explore: nu mai apasă de două ori la rând (a doua apăsare îl oprea). Apasă doar dacă e gri de cel puțin 2 secunde și nu mai des de o dată la 45 de secunde."
+    "latestVersionCode": 51,
+    "latestVersionName": "6.0",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.0.apk",
+    "apkSha256": "5dd83bc564e2aa9defddf32566b187155bfc84f7ff1981b6f0220f29b8b59f9c",
+    "changelog": "v6.0\n- Pe ecranul Resume citește recompensa („+3 COIN”) și o scrie în jurnal; dacă o reclamă închisă devreme nu a dat coins, data viitoare așteaptă mai mult.\n- Reclama RAID de la AppLovin (numărătoare jos-stânga) e recunoscută ca reclamă lungă: jocul se repornește.\n- La rețelele unde Înapoi n-a mers niciodată (AppLovin) nu mai pierde timp cu el, iar Google Play nu mai e apăsat unde doar deschide magazinul.\n- Jocul păzit nu mai devine Chrome după o reclamă."
   }
 }
