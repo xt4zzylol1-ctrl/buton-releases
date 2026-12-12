@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 58,
-    "latestVersionName": "6.7",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.7.apk",
-    "apkSha256": "a4e364fbfb274ef6c4466a106e029b80c4c876c661f2e9d16bf6a7de1dc29427",
-    "changelog": "v6.7\n- În aplicație, cardul Vânător: comutator „Puzzle-uri automate” și două timpi reglabili cu − / +: după cât timp pe loc apasă pătratul albastru (implicit 2 min) și după cât timp de la apariția puzzle-ului începe rezolvarea (implicit 1 s).\n- Textul de sus arată și „încep rezolvarea în N s”."
+    "latestVersionCode": 59,
+    "latestVersionName": "6.8",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.8.apk",
+    "apkSha256": "4984c537ce0dca1b9a3edfc1a920d20242f41f8b926a9647e3c8f22425b2b9a9",
+    "changelog": "v6.8\n- Puzzle-uri rezolvate ca de un om: atingeri cu degetul (nu apăsări de buton), niciodată în același punct, glisare ușor curbată cu viteză diferită, pauze diferite între mutări și înainte de prima mutare. Și pătratul albastru e apăsat la fel."
   }
 }
