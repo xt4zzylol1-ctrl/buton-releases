@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 55,
-    "latestVersionName": "6.4",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.4.apk",
-    "apkSha256": "73f13148d2e9df91ced61d4e1a33f0bec70277c0a7053f1e31dc6ae09175de53",
-    "changelog": "v6.4\n- Puzzle-uri: dacă stai pe același pătrat 2 minute fără reclame, Buton apasă pătratul albastru și rezolvă puzzle-urile (Swipe to Match, Tap The Pair, Tap The Colors), de cel mult 3 ori sau până vin 3 reclame.\n- Harta e recunoscută și când Auto Explore e pornit (albastru) sau când butonul UPDATE acoperă rândul de jos: Sentinel și târnăcopul merg și atunci.\n- Nu mai apasă Auto Explore cât e un puzzle deschis."
+    "latestVersionCode": 56,
+    "latestVersionName": "6.5",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.5.apk",
+    "apkSha256": "3814004769a38d343b03d4cce4182dec2846a922c32c961db58f354e18347377",
+    "changelog": "v6.5\n- Târnăcop: când se umple și jocul nu minează singur în ~1 secundă, Buton îl apasă imediat (înainte aștepta 3-6 secunde).\n- Textul discret de sus apare și în afara reclamelor: ce face Buton pe hartă și ce apasă.\n- Tot acolo: cronometru până pornesc singure puzzle-urile (2 minute pe loc, fără reclame)."
   }
 }
