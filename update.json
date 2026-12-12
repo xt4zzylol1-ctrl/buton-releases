@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 68,
-    "latestVersionName": "7.7",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.7.apk",
-    "apkSha256": "0f52f933711867b2ba17adf8e38524602f70251448beb8f2ebae26868ae16bcf",
-    "changelog": "v7.7\n- Panou alb pe tot ecranul cu X (ca la AliExpress): apasă Înapoi imediat (încă o dată după 5 s dacă e nevoie).\n- Dacă Buton repornește în timpul unei reclame (de ex. la actualizare), continuă să o urmărească și o închide.\n- Conține tot din 7.6 (limita zilnică), 7.5 (UPDATE singur) și 7.4."
+    "latestVersionCode": 69,
+    "latestVersionName": "7.8",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.8.apk",
+    "apkSha256": "f74b0e6aeddecd720912520f309d307e3f6bcea356dd254ea3f5676a2e36f4fd",
+    "changelog": "v7.8\n- AliExpress/Fyber: când apare X-ul, îl apasă imediat (Înapoi doar dacă X-ul n-a închis-o).\n- Târnăcop: nu-l mai apasă de mai multe ori la rând; oferta „earn N coin” sau o reclamă după apăsare înseamnă că a minat.\n- Conține tot din 7.7."
   }
 }
