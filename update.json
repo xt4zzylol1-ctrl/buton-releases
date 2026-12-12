@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 64,
-    "latestVersionName": "7.3",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.3.apk",
-    "apkSha256": "b05ec53eda2ecdf5a4d33a2855e54f53bffa2c07db2f521dbc48b38593c4fae9",
-    "changelog": "v7.3\n- Fereastra „TILE REFRESH” nu mai e luată drept „Earn more”: Buton bifează o dată „Always choose minigame clearing”, apoi apasă butonul albastru „PLAY A MINIGAME” și rezolvă puzzle-ul. Nu apasă „Earn More with a Survey”."
+    "latestVersionCode": 65,
+    "latestVersionName": "7.4",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.4.apk",
+    "apkSha256": "70d94fb99a0c5b8cc45599875d5c4e2af78f1b1c11f4940b9a0ad7aff9d2c883",
+    "changelog": "v7.4\n- Târnăcopul: îl apasă imediat ce devine albastru (încărcat) dacă jocul nu minează singur.\n- Repornirea jocului închide doar jocul din Recente, nu altă aplicație.\n- AliExpress și alte reclame: la panoul alb apasă Înapoi, iar când apare X-ul apasă din nou Înapoi (apoi Resume). Învață la ce rețele merge.\n- Reclamele cu bară jos: așteaptă să se umple bara, apoi Înapoi.\n- Pătratul albastru după 5 secunde; puzzle-urile se rezolvă puțin mai repede."
   }
 }
