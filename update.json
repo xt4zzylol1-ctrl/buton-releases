@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 59,
-    "latestVersionName": "6.8",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.8.apk",
-    "apkSha256": "4984c537ce0dca1b9a3edfc1a920d20242f41f8b926a9647e3c8f22425b2b9a9",
-    "changelog": "v6.8\n- Puzzle-uri rezolvate ca de un om: atingeri cu degetul (nu apăsări de buton), niciodată în același punct, glisare ușor curbată cu viteză diferită, pauze diferite între mutări și înainte de prima mutare. Și pătratul albastru e apăsat la fel."
+    "latestVersionCode": 60,
+    "latestVersionName": "6.9",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.9.apk",
+    "apkSha256": "345d91918ec881169c149195f2e0f2f6daf551fcabc87c5ce729c4b21430dae0",
+    "changelog": "v6.9\n- Tap The Pair: apasă doar căsuțe colorate, numai când grila stă pe loc (două poze la rând la fel), și apasă perechea repede; nu reîncearcă o pereche care n-a mers.\n- Swipe to Match și celelalte: învață ce fel de atingere e luată în seamă (glisare, atingere pe bară sau apăsare) și o folosește prima data viitoare.\n- Tap The Colors: reacționează mai repede la căsuța colorată.\n- SentinelX: când bara e goală, așteaptă până la 25 s să apară Rescan, în loc să închidă fereastra după 3 s.\n- Textul de sus e mai lat (nu se mai taie al doilea rând).\n- Soldul de coins în jurnal (la 30 min) și în statistici, plus numărul de puzzle-uri."
   }
 }
