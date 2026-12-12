@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 56,
-    "latestVersionName": "6.5",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.5.apk",
-    "apkSha256": "3814004769a38d343b03d4cce4182dec2846a922c32c961db58f354e18347377",
-    "changelog": "v6.5\n- Târnăcop: când se umple și jocul nu minează singur în ~1 secundă, Buton îl apasă imediat (înainte aștepta 3-6 secunde).\n- Textul discret de sus apare și în afara reclamelor: ce face Buton pe hartă și ce apasă.\n- Tot acolo: cronometru până pornesc singure puzzle-urile (2 minute pe loc, fără reclame)."
+    "latestVersionCode": 57,
+    "latestVersionName": "6.6",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.6.apk",
+    "apkSha256": "e7067d3f0dad289f98b3a92aa87d0f0ef37abb4a47246ff16438097e14009112",
+    "changelog": "v6.6\n- SentinelX: după scanare NFC-ul se oprește singur imediat (și dacă l-ai pornit tu), ca să nu mai citească încontinuu cardul de pe spate. Înainte Buton apăsa iconița NFC din bara de sus în loc de butonul din setări rapide.\n- Târnăcop: când se umple și jocul nu minează singur în ~1 secundă, Buton îl apasă imediat.\n- Textul discret de sus apare și în afara reclamelor (ce face și ce apasă Buton), cu cronometru până pornesc puzzle-urile."
   }
 }
