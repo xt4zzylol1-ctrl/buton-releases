@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 54,
-    "latestVersionName": "6.3",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.3.apk",
-    "apkSha256": "2bd0cf8eaf33aabc90f7509b0ce76bf91282e3a541cf4ec2e9cf4f19bff09948",
-    "changelog": "v6.3\n- Dacă pe reclamă apare un cronometru de peste 100 de secunde, jocul se închide și se redeschide imediat (ca la RAID).\n- Include 6.2: închiderea prin aplicațiile recente, fără Setări."
+    "latestVersionCode": 55,
+    "latestVersionName": "6.4",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.4.apk",
+    "apkSha256": "73f13148d2e9df91ced61d4e1a33f0bec70277c0a7053f1e31dc6ae09175de53",
+    "changelog": "v6.4\n- Puzzle-uri: dacă stai pe același pătrat 2 minute fără reclame, Buton apasă pătratul albastru și rezolvă puzzle-urile (Swipe to Match, Tap The Pair, Tap The Colors), de cel mult 3 ori sau până vin 3 reclame.\n- Harta e recunoscută și când Auto Explore e pornit (albastru) sau când butonul UPDATE acoperă rândul de jos: Sentinel și târnăcopul merg și atunci.\n- Nu mai apasă Auto Explore cât e un puzzle deschis."
   }
 }
