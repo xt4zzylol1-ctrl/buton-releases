@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 69,
-    "latestVersionName": "7.8",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.8.apk",
-    "apkSha256": "f74b0e6aeddecd720912520f309d307e3f6bcea356dd254ea3f5676a2e36f4fd",
-    "changelog": "v7.8\n- AliExpress/Fyber: când apare X-ul, îl apasă imediat (Înapoi doar dacă X-ul n-a închis-o).\n- Târnăcop: nu-l mai apasă de mai multe ori la rând; oferta „earn N coin” sau o reclamă după apăsare înseamnă că a minat.\n- Conține tot din 7.7."
+    "latestVersionCode": 70,
+    "latestVersionName": "7.9",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.9.apk",
+    "apkSha256": "47bd454476e4e2aae0a7b15d95d7c8092dd4550c325ee9027276eb5520903af5",
+    "changelog": "v7.9\n- Repornirea jocului: în Recente, cardul jocului (COIN) era la margine, pe jumătate ascuns. Acum Buton derulează lista până îl aduce în mijloc și închide doar jocul.\n- Conține tot din 7.8."
   }
 }
