@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 61,
-    "latestVersionName": "7.0",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.0.apk",
-    "apkSha256": "5ce36cfdd857b068eca8296508a2651e86f2364a611de951658961a13b0806ed",
-    "changelog": "v7.0\n- Tap The Pair mai rapid: Buton citește titlul și locul căsuțelor o singură dată pe puzzle, așa că apasă perechea la ~0,5 s mai devreme, înainte să se schimbe grila.\n- Conține tot din 6.8 și 6.9 (atingeri ca de om, perechi doar pe grilă stabilă, învață ce atingere merge, Sentinel, sold)."
+    "latestVersionCode": 62,
+    "latestVersionName": "7.1",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.1.apk",
+    "apkSha256": "6caf7af41211971fc933d9274c7d8de6bcacc69c247d2453c5434869b446d9d8",
+    "changelog": "v7.1\n- Fyber: bara de jos nu mai declanșează Înapoi la nesfârșit (Înapoi acolo nu merge până la ~30 s). Regula cu bara: o singură încercare pe reclamă și deloc la rețelele unde n-a mers niciodată.\n- Înapoi: cel mult 3 încercări ratate pe reclamă, apoi încearcă altceva.\n- SentinelX: dacă scanarea e încă activă, nu mai deschide fereastra la 20 min, ci la 20, apoi 40, apoi 60 min.\n- Conține tot din 7.0."
   }
 }
