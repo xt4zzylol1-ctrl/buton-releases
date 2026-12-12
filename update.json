@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 63,
-    "latestVersionName": "7.2",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.2.apk",
-    "apkSha256": "74e89bde0fbfb14210bf61a5aa2a794d96626e1972ce95debcab61ba7f17b80b",
-    "changelog": "v7.2\n- Repornirea „din prima” la reclamele lungi nu mai lovește reclame AppLovin normale: o reclamă e recunoscută după aspect doar dacă a fost repornită de 2 ori, iar dacă o reclamă cu același aspect se închide normal, Buton uită aspectul.\n- Conține tot din 7.1 și 7.0."
+    "latestVersionCode": 64,
+    "latestVersionName": "7.3",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.3.apk",
+    "apkSha256": "b05ec53eda2ecdf5a4d33a2855e54f53bffa2c07db2f521dbc48b38593c4fae9",
+    "changelog": "v7.3\n- Fereastra „TILE REFRESH” nu mai e luată drept „Earn more”: Buton bifează o dată „Always choose minigame clearing”, apoi apasă butonul albastru „PLAY A MINIGAME” și rezolvă puzzle-ul. Nu apasă „Earn More with a Survey”."
   }
 }
