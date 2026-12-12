@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 66,
-    "latestVersionName": "7.5",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.5.apk",
-    "apkSha256": "87f56314b406282468ea2b42c38bc8a49f2e5ced21f6324a0993728279abe4e9",
-    "changelog": "v7.5\n- Butonul UPDATE apasă singur „Update” în fereastra de instalare.\n- După actualizare, aplicația Buton se redeschide singură.\n(Merge de la următoarea actualizare după aceasta.)\n- Conține tot din 7.4 (târnăcop, repornire, AliExpress, bara de jos, puzzle-uri)."
+    "latestVersionCode": 67,
+    "latestVersionName": "7.6",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.6.apk",
+    "apkSha256": "7adc7a481dbb20d7963487ab2323d9844913c6842b288c613859da5c1d563e2b",
+    "changelog": "v7.6\n- Când jocul arată limita zilnică („This limit helps minimize overly redundant data”), Buton apasă OK și oprește puzzle-urile până mâine la 00:05.\n- Conține tot din 7.5 (UPDATE apasă singur, redeschide aplicația) și 7.4."
   }
 }
