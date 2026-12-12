@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 70,
-    "latestVersionName": "7.9",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.9.apk",
-    "apkSha256": "47bd454476e4e2aae0a7b15d95d7c8092dd4550c325ee9027276eb5520903af5",
-    "changelog": "v7.9\n- Repornirea jocului: în Recente, cardul jocului (COIN) era la margine, pe jumătate ascuns. Acum Buton derulează lista până îl aduce în mijloc și închide doar jocul.\n- Conține tot din 7.8."
+    "latestVersionCode": 71,
+    "latestVersionName": "8.0",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.0.apk",
+    "apkSha256": "2e6d394035fbd3747f36131e310c61e7387ea015fd4d426293ce5fb19521b85f",
+    "changelog": "v8.0\n- Fyber/Mintegral (AliExpress etc.): când apare X-ul, apasă Înapoi după 1.5 s (și la 3 s), apoi X-ul dacă e nevoie. Înapoi o închidea mereu, X-ul apăsat imediat nu.\n- Conține tot din 7.9 (repornirea închide doar jocul)."
   }
 }
