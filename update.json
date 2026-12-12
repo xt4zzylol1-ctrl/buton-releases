@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 52,
-    "latestVersionName": "6.1",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.1.apk",
-    "apkSha256": "b7b5587b3d90c03e78d8e918d4105d97e9c3519432a7ce21c2d1afdf9693c2bb",
-    "changelog": "v6.1\n- Reclamele lungi de tip RAID: jocul se închide și se redeschide imediat ce sunt recunoscute (nu după 12–44 s).\n- Ține minte cum arată o reclamă pentru care a repornit jocul și data viitoare repornește din prima secundă."
+    "latestVersionCode": 53,
+    "latestVersionName": "6.2",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.2.apk",
+    "apkSha256": "b9f1bdd409365b08d64ad035fc0dc89e3b903db4f5fe9dc2c20857219e8f0037",
+    "changelog": "v6.2\n- Repornirea la reclamele RAID nu mai trece prin Setări: închide jocul direct din aplicațiile recente și îl redeschide, totul automat, în ~2 secunde."
   }
 }
