@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 65,
-    "latestVersionName": "7.4",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.4.apk",
-    "apkSha256": "70d94fb99a0c5b8cc45599875d5c4e2af78f1b1c11f4940b9a0ad7aff9d2c883",
-    "changelog": "v7.4\n- Târnăcopul: îl apasă imediat ce devine albastru (încărcat) dacă jocul nu minează singur.\n- Repornirea jocului închide doar jocul din Recente, nu altă aplicație.\n- AliExpress și alte reclame: la panoul alb apasă Înapoi, iar când apare X-ul apasă din nou Înapoi (apoi Resume). Învață la ce rețele merge.\n- Reclamele cu bară jos: așteaptă să se umple bara, apoi Înapoi.\n- Pătratul albastru după 5 secunde; puzzle-urile se rezolvă puțin mai repede."
+    "latestVersionCode": 66,
+    "latestVersionName": "7.5",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.5.apk",
+    "apkSha256": "87f56314b406282468ea2b42c38bc8a49f2e5ced21f6324a0993728279abe4e9",
+    "changelog": "v7.5\n- Butonul UPDATE apasă singur „Update” în fereastra de instalare.\n- După actualizare, aplicația Buton se redeschide singură.\n(Merge de la următoarea actualizare după aceasta.)\n- Conține tot din 7.4 (târnăcop, repornire, AliExpress, bara de jos, puzzle-uri)."
   }
 }
