@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 51,
-    "latestVersionName": "6.0",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.0.apk",
-    "apkSha256": "5dd83bc564e2aa9defddf32566b187155bfc84f7ff1981b6f0220f29b8b59f9c",
-    "changelog": "v6.0\n- Pe ecranul Resume citește recompensa („+3 COIN”) și o scrie în jurnal; dacă o reclamă închisă devreme nu a dat coins, data viitoare așteaptă mai mult.\n- Reclama RAID de la AppLovin (numărătoare jos-stânga) e recunoscută ca reclamă lungă: jocul se repornește.\n- La rețelele unde Înapoi n-a mers niciodată (AppLovin) nu mai pierde timp cu el, iar Google Play nu mai e apăsat unde doar deschide magazinul.\n- Jocul păzit nu mai devine Chrome după o reclamă."
+    "latestVersionCode": 52,
+    "latestVersionName": "6.1",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.1.apk",
+    "apkSha256": "b7b5587b3d90c03e78d8e918d4105d97e9c3519432a7ce21c2d1afdf9693c2bb",
+    "changelog": "v6.1\n- Reclamele lungi de tip RAID: jocul se închide și se redeschide imediat ce sunt recunoscute (nu după 12–44 s).\n- Ține minte cum arată o reclamă pentru care a repornit jocul și data viitoare repornește din prima secundă."
   }
 }
