@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 60,
-    "latestVersionName": "6.9",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v6.9.apk",
-    "apkSha256": "345d91918ec881169c149195f2e0f2f6daf551fcabc87c5ce729c4b21430dae0",
-    "changelog": "v6.9\n- Tap The Pair: apasă doar căsuțe colorate, numai când grila stă pe loc (două poze la rând la fel), și apasă perechea repede; nu reîncearcă o pereche care n-a mers.\n- Swipe to Match și celelalte: învață ce fel de atingere e luată în seamă (glisare, atingere pe bară sau apăsare) și o folosește prima data viitoare.\n- Tap The Colors: reacționează mai repede la căsuța colorată.\n- SentinelX: când bara e goală, așteaptă până la 25 s să apară Rescan, în loc să închidă fereastra după 3 s.\n- Textul de sus e mai lat (nu se mai taie al doilea rând).\n- Soldul de coins în jurnal (la 30 min) și în statistici, plus numărul de puzzle-uri."
+    "latestVersionCode": 61,
+    "latestVersionName": "7.0",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v7.0.apk",
+    "apkSha256": "5ce36cfdd857b068eca8296508a2651e86f2364a611de951658961a13b0806ed",
+    "changelog": "v7.0\n- Tap The Pair mai rapid: Buton citește titlul și locul căsuțelor o singură dată pe puzzle, așa că apasă perechea la ~0,5 s mai devreme, înainte să se schimbe grila.\n- Conține tot din 6.8 și 6.9 (atingeri ca de om, perechi doar pe grilă stabilă, învață ce atingere merge, Sentinel, sold)."
   }
 }
