@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 81,
-    "latestVersionName": "9.0",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v9.0.apk",
-    "apkSha256": "c91f4c4a92b4ae5b9e445f3d8591a8d479149f3f3d2ecaf6b067c89e312510ed",
-    "changelog": "v9.0\n- X-ul nu mai e apăsat înainte de 11 s: la 5–7 s reclama se închidea fără recompensă (Unity, Chartboost). Dacă apare mai devreme, îl apasă exact la 11 s.\n- Nu mai apasă „X-uri” false din stânga-sus la AppLovin.\n- Tile refresh: verifică pe poză dacă bifa „Always” s-a pus; dacă nu, o pune altfel, apoi apasă butonul albastru."
+    "latestVersionCode": 82,
+    "latestVersionName": "9.1",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v9.1.apk",
+    "apkSha256": "4479e8542528bc44f3021c151932436bcb455483148ee157a143eae66e0c00c8",
+    "changelog": "v9.1\n- Puzzle-uri: dacă ne punem în mișcare (harta din spatele puzzle-ului se mută), închide puzzle-ul cu X și continuă minarea (Auto Explore).\n- Tile refresh: citește bifa „Always” pe poză (bifa e gri); dacă e deja pusă nu o mai apasă, doar Play.\n- Nu mai apasă „skip” la Fyber (închidea reclama fără recompensă)."
   }
 }
