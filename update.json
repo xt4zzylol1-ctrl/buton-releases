@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 78,
-    "latestVersionName": "8.7",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.7.apk",
-    "apkSha256": "257fa40bb080278373c593ac4633ce7c15ff8e92c31370038aa773b263afba21",
-    "changelog": "v8.7\n- Statistici animate: bare colorate care cresc (✅ merită, ⚠️ sub medie, ⛔ nu merită), cifre mari care numără, linia mediei pe fiecare bară.\n- Azi: 3 căsuțe mari (coins, reclame, timp în reclame).\n- Pe zile: câte un card pe zi, cu bara împărțită pe rețele (fiecare rețea are culoarea ei).\n- Apeși pe o rețea la Profit și vezi detaliile (total, pe reclamă, cât înseamnă în pătrate)."
+    "latestVersionCode": 79,
+    "latestVersionName": "8.8",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.8.apk",
+    "apkSha256": "9690ac9394613f1813d67438c97ddee67a7203d2b5313d35df9dcaabdd13e3ce",
+    "changelog": "v8.8\n- Fereastra „Location permissions”: apasă singur „Enable” (și „Allow” dacă întreabă și Android), apoi continuă.\n- Fereastra „Auto Collect”: apasă „Okay”.\n- Tile refresh: bifează „Always” de fiecare dată când apare, apoi butonul albastru; dacă bifa nu ține, încearcă altfel.\n- Buton plutitor nou 🧩 (sub UPDATE): pornește/oprește puzzle-urile automate dintr-o atingere; îl poți muta."
   }
 }
