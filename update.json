@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 79,
-    "latestVersionName": "8.8",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.8.apk",
-    "apkSha256": "9690ac9394613f1813d67438c97ddee67a7203d2b5313d35df9dcaabdd13e3ce",
-    "changelog": "v8.8\n- Fereastra „Location permissions”: apasă singur „Enable” (și „Allow” dacă întreabă și Android), apoi continuă.\n- Fereastra „Auto Collect”: apasă „Okay”.\n- Tile refresh: bifează „Always” de fiecare dată când apare, apoi butonul albastru; dacă bifa nu ține, încearcă altfel.\n- Buton plutitor nou 🧩 (sub UPDATE): pornește/oprește puzzle-urile automate dintr-o atingere; îl poți muta."
+    "latestVersionCode": 80,
+    "latestVersionName": "8.9",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.9.apk",
+    "apkSha256": "fb3d7b1998896df9c8803e861f75459f8a1917c3a47db594c53e4a6c2917d34b",
+    "changelog": "v8.9\n- Când oprești puzzle-urile (butonul 🧩 sau din aplicație): închide puzzle-ul deschis cu X-ul din dreapta sus, apasă iar Auto Explore și continuă minarea."
   }
 }
