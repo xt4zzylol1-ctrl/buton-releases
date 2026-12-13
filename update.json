@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 76,
-    "latestVersionName": "8.5",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.5.apk",
-    "apkSha256": "b304749bfae40414c52b1ef3379a4350f9976180289d1c40d41e10db0cbc599d",
-    "changelog": "v8.5\n- SentinelX: NFC se oprește imediat ce cardul a fost citit (nu după Done). NFC pornit de Buton nu stă niciodată mai mult de 25 s (era 3 min). Dacă fereastra Sentinel nu s-a deschis, NFC se oprește pe loc.\n- Oprirea NFC mai rapidă: merge direct la pagina NFC (țigla nu e în setările rapide) și revine în joc imediat ce s-a oprit.\n- Conține tot din 8.4 (X instant, puzzle-uri după 01:00)."
+    "latestVersionCode": 77,
+    "latestVersionName": "8.6",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.6.apk",
+    "apkSha256": "6233e4df31867abe27dd1199bf8a67365b1b4b74a9f80c6a3034c6d242ac3aad",
+    "changelog": "v8.6\n- Statistici noi: Profit (monede pe minut pe fiecare rețea), cele mai lungi reclame, Pe zile, Nu merită. Comparație cu minarea (un pătrat ≈ 0.20 coins, reglabil).\n- Nu mai apasă Înapoi înainte de 11 s: la 8 s reclamele Vungle/Unity/ironSource/Chartboost nu dădeau recompensa.\n- Sentinel nu mai pornește NFC după „Detected” și nici cât rulează o reclamă; cât e NFC pornit nu pornește reclame."
   }
 }
