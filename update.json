@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 75,
-    "latestVersionName": "8.4",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.4.apk",
-    "apkSha256": "5200b60cc2accc611c5d4ba690b9b246dc583c262520a5bf1cab196f78489e9f",
-    "changelog": "v8.4\n- X-ul se apasă INSTANT: și pe panoul de la final (ca la Bumpy/AppLovin cu GET), și când apare X-ul oriunde sus. Dacă reclama nu se închide, Înapoi la 1.5 s și 3 s, apoi din nou X.\n- Puzzle-uri: limita zilnică se resetează la 01:00 (ora ta); pauza greșită de azi e ștearsă.\n- Conține tot din 8.2."
+    "latestVersionCode": 76,
+    "latestVersionName": "8.5",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.5.apk",
+    "apkSha256": "b304749bfae40414c52b1ef3379a4350f9976180289d1c40d41e10db0cbc599d",
+    "changelog": "v8.5\n- SentinelX: NFC se oprește imediat ce cardul a fost citit (nu după Done). NFC pornit de Buton nu stă niciodată mai mult de 25 s (era 3 min). Dacă fereastra Sentinel nu s-a deschis, NFC se oprește pe loc.\n- Oprirea NFC mai rapidă: merge direct la pagina NFC (țigla nu e în setările rapide) și revine în joc imediat ce s-a oprit.\n- Conține tot din 8.4 (X instant, puzzle-uri după 01:00)."
   }
 }
