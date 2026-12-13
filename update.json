@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 77,
-    "latestVersionName": "8.6",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.6.apk",
-    "apkSha256": "6233e4df31867abe27dd1199bf8a67365b1b4b74a9f80c6a3034c6d242ac3aad",
-    "changelog": "v8.6\n- Statistici noi: Profit (monede pe minut pe fiecare rețea), cele mai lungi reclame, Pe zile, Nu merită. Comparație cu minarea (un pătrat ≈ 0.20 coins, reglabil).\n- Nu mai apasă Înapoi înainte de 11 s: la 8 s reclamele Vungle/Unity/ironSource/Chartboost nu dădeau recompensa.\n- Sentinel nu mai pornește NFC după „Detected” și nici cât rulează o reclamă; cât e NFC pornit nu pornește reclame."
+    "latestVersionCode": 78,
+    "latestVersionName": "8.7",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.7.apk",
+    "apkSha256": "257fa40bb080278373c593ac4633ce7c15ff8e92c31370038aa773b263afba21",
+    "changelog": "v8.7\n- Statistici animate: bare colorate care cresc (✅ merită, ⚠️ sub medie, ⛔ nu merită), cifre mari care numără, linia mediei pe fiecare bară.\n- Azi: 3 căsuțe mari (coins, reclame, timp în reclame).\n- Pe zile: câte un card pe zi, cu bara împărțită pe rețele (fiecare rețea are culoarea ei).\n- Apeși pe o rețea la Profit și vezi detaliile (total, pe reclamă, cât înseamnă în pătrate)."
   }
 }
