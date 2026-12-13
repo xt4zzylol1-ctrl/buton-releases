@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 74,
-    "latestVersionName": "8.3",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.3.apk",
-    "apkSha256": "65587b6e95e880407ed2739c8bb10b0491016dbfa5d6233fe4f2fc03e72d29fc",
-    "changelog": "v8.3\n- Puzzle-uri: limita zilnică a jocului se resetează la 01:00 (ora ta), nu la miezul nopții. Pauza ținea greșit toată ziua de azi; acum puzzle-urile pornesc din nou și pauza ține doar până la reset.\n- Conține tot din 8.2 (BidMachine cu recompensă, repornirea doar a jocului, X la Fyber/Mintegral, târnăcop mai cumpătat)."
+    "latestVersionCode": 75,
+    "latestVersionName": "8.4",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v8.4.apk",
+    "apkSha256": "5200b60cc2accc611c5d4ba690b9b246dc583c262520a5bf1cab196f78489e9f",
+    "changelog": "v8.4\n- X-ul se apasă INSTANT: și pe panoul de la final (ca la Bumpy/AppLovin cu GET), și când apare X-ul oriunde sus. Dacă reclama nu se închide, Înapoi la 1.5 s și 3 s, apoi din nou X.\n- Puzzle-uri: limita zilnică se resetează la 01:00 (ora ta); pauza greșită de azi e ștearsă.\n- Conține tot din 8.2."
   }
 }
