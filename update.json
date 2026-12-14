@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 85,
-    "latestVersionName": "9.4",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v9.4.apk",
-    "apkSha256": "4b82c33839afd9e66b94131eeb01d0a4f048d9c7b65243d5533e5c873af96405",
-    "changelog": "v9.4\n- Actualizările se instalează singure, fără să mai apeși UPDATE.\n- Conține tot din 9.3: Auto Explore apăsat imediat după repornirea jocului, Google Play închis de fiecare dată când îl deschide o reclamă."
+    "latestVersionCode": 86,
+    "latestVersionName": "9.5",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v9.5.apk",
+    "apkSha256": "1624f32c36f6f069f69ff666e57cefb8587a27348e6230f5bdcaacd833f87b48",
+    "changelog": "v9.5\n- Când mergi, Buton nu mai apasă pătratul albastru: dacă harta s-a mișcat de 2 ori în ultimele 2 minute, puzzle-urile așteaptă până stai pe loc 90 de secunde. Dacă pornești în timpul puzzle-urilor, se opresc.\n- După repornirea jocului nu mai deschide puzzle-ul imediat.\n- La reclamele unde Înapoi nu merge aproape niciodată (AppLovin), nu mai pierde ~7 s cu Înapoi: trece direct la X / Google Play."
   }
 }
