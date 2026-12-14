@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 91,
-    "latestVersionName": "10.0",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v10.0.apk",
-    "apkSha256": "38427ec6b01bfc2b6da8d21a3bbd22f6644a037b889d89bebdab554e772f4fb4",
-    "changelog": "v10.0\n- Auto Explore e pornit iar imediat după ce se închide o fereastră a jocului (Earn more, No thanks, recompense, Sentinel, Location, Auto Collect) sau o reclamă.\n- Reparat: uneori Buton apăsa Auto Explore când era deja pornit (citea greșit lumina verde când harta din spate era luminată) și astfel îl oprea.\n- Harta e recunoscută și când butonul Auto Explore e albastru închis."
+    "latestVersionCode": 92,
+    "latestVersionName": "10.1",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v10.1.apk",
+    "apkSha256": "b0576a7178284e06645ae267cf862fb767ebdf125aeb9d49b62cef540fe90fd2",
+    "changelog": "Buton nu mai crede că mergi când stai pe loc: puzzle-urile pornesc la timp."
   }
 }
