@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 82,
-    "latestVersionName": "9.1",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v9.1.apk",
-    "apkSha256": "4479e8542528bc44f3021c151932436bcb455483148ee157a143eae66e0c00c8",
-    "changelog": "v9.1\n- Puzzle-uri: dacă ne punem în mișcare (harta din spatele puzzle-ului se mută), închide puzzle-ul cu X și continuă minarea (Auto Explore).\n- Tile refresh: citește bifa „Always” pe poză (bifa e gri); dacă e deja pusă nu o mai apasă, doar Play.\n- Nu mai apasă „skip” la Fyber (închidea reclama fără recompensă)."
+    "latestVersionCode": 83,
+    "latestVersionName": "9.2",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v9.2.apk",
+    "apkSha256": "ed3e664900ee1962655fb4f8144033a1374ad88ec1a2a001f3b58011ca5b570d",
+    "changelog": "v9.2\n- Statistici: pentru fiecare zi, câți coins ai făcut în total, din reclame și din minat (din sold), cu bare animate. Comparația cu pătratele și setarea „Un pătrat minat aduce” au fost scoase.\n- Buton măsoară cât stă jocul deschis, ca să arate câți coins pe minut aduce minatul și ce reclame aduc mai puțin decât el.\n- Reclamele AppLovin de tip „Don't miss out” (cu bara de jos: iconiță + Install) sunt recunoscute din prima secundă: jocul e repornit imediat, fără să mai aștepte.\n- Buton plutitor nou 🔅: luminozitatea la 10% (încă o apăsare o pune înapoi). Prima dată cere „Permite modificarea setărilor de sistem”."
   }
 }
