@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 92,
-    "latestVersionName": "10.1",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v10.1.apk",
-    "apkSha256": "b0576a7178284e06645ae267cf862fb767ebdf125aeb9d49b62cef540fe90fd2",
-    "changelog": "Buton nu mai crede că mergi când stai pe loc: puzzle-urile pornesc la timp."
+    "latestVersionCode": 93,
+    "latestVersionName": "10.2",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v10.2.apk",
+    "apkSha256": "df69d3fa8ffffda42cc7e4798d7f8015924e3b84a383cbd21899b9f5baf05833",
+    "changelog": "Auto Explore se apasă din nou dacă prima apăsare a venit cât jocul încă se încărca. Plus: nu mai crede că mergi când stai pe loc."
   }
 }
