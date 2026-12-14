@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 88,
-    "latestVersionName": "9.7",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v9.7.apk",
-    "apkSha256": "f60c9b6fda932edc8732051750bd6f278814349bf46caa9ab54db73577badc18",
-    "changelog": "v9.7\n- Reclamele care oferă mai mult de 3 coins nu mai sunt oprite prin repornirea jocului: Buton le lasă până la capăt, oricât ar dura."
+    "latestVersionCode": 89,
+    "latestVersionName": "9.8",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v9.8.apk",
+    "apkSha256": "7bbf4aba911baa6e2b35c42856d50b243ff752f780d1012a0d39b2af3e96e735",
+    "changelog": "v9.8\n- După repornirea jocului, Auto Explore pare aprins 2-4 secunde cât se încarcă jocul, apoi devine gri. Buton nu se mai lasă păcălit: așteaptă să vadă butonul aprins 3 secunde la rând și îl apasă imediat ce e gri."
   }
 }
