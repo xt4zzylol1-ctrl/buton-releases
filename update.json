@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 87,
-    "latestVersionName": "9.6",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v9.6.apk",
-    "apkSha256": "95cd28f6139c5b1674b024ec7b0d0a50b82fe28c2945c234b583f854ea91d047",
-    "changelog": "v9.6\n- Puzzle deschis și pornești la drum: Buton simte pașii din mișcarea telefonului, închide puzzle-ul cu X în câteva secunde și pornește imediat Auto Explore.\n- Dacă harta din spatele puzzle-ului se mută (un salt), îl închide și așa.\n- Cât timp mergi nu începe runde noi de puzzle-uri."
+    "latestVersionCode": 88,
+    "latestVersionName": "9.7",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v9.7.apk",
+    "apkSha256": "f60c9b6fda932edc8732051750bd6f278814349bf46caa9ab54db73577badc18",
+    "changelog": "v9.7\n- Reclamele care oferă mai mult de 3 coins nu mai sunt oprite prin repornirea jocului: Buton le lasă până la capăt, oricât ar dura."
   }
 }
