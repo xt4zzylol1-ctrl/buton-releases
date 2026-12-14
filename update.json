@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 89,
-    "latestVersionName": "9.8",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v9.8.apk",
-    "apkSha256": "7bbf4aba911baa6e2b35c42856d50b243ff752f780d1012a0d39b2af3e96e735",
-    "changelog": "v9.8\n- După repornirea jocului, Auto Explore pare aprins 2-4 secunde cât se încarcă jocul, apoi devine gri. Buton nu se mai lasă păcălit: așteaptă să vadă butonul aprins 3 secunde la rând și îl apasă imediat ce e gri."
+    "latestVersionCode": 90,
+    "latestVersionName": "9.9",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v9.9.apk",
+    "apkSha256": "8f334a907c493fe9212428ea93b122ace02dd0b2b2a15afd9c1b7f3c2ea12ac4",
+    "changelog": "v9.9\n- Reclamele cu bara care se mișcă repede (Vungle) nu mai sunt închise cu Înapoi înainte de 11 secunde: azi 4 reclame închise la 2-9 s n-au dat recompensă.\n- Cât timp numărătoarea din colț încă merge, Buton nu apasă Înapoi.\n- Dacă o reclamă tot nu dă recompensă, Buton ține minte și data viitoare așteaptă mai mult la acea reclamă."
   }
 }
