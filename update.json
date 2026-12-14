@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 84,
-    "latestVersionName": "9.3",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v9.3.apk",
-    "apkSha256": "4149b2fe6d019c96e8034eea1991c7ed3b288c8c442b0222314646395efdddc4",
-    "changelog": "v9.3\n- După repornirea jocului, Auto Explore e apăsat imediat ce apare harta (Buton se uită la 0.6 s, nu la 5 s). Sentinel, târnăcopul și puzzle-urile așteaptă până pornește Auto Explore.\n- Dacă o reclamă deschide Google Play (sau browserul) a doua oară, paza îl închide din nou, de fiecare dată."
+    "latestVersionCode": 85,
+    "latestVersionName": "9.4",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v9.4.apk",
+    "apkSha256": "4b82c33839afd9e66b94131eeb01d0a4f048d9c7b65243d5533e5c873af96405",
+    "changelog": "v9.4\n- Actualizările se instalează singure, fără să mai apeși UPDATE.\n- Conține tot din 9.3: Auto Explore apăsat imediat după repornirea jocului, Google Play închis de fiecare dată când îl deschide o reclamă."
   }
 }
