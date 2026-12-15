@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 95,
-    "latestVersionName": "10.4",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v10.4.apk",
-    "apkSha256": "aa929dae42990a4d2064f105e17cc029b182afcc0bfcdf285c7361e5c0d77347",
-    "changelog": "Târnăcopul se apasă imediat când bara se retrage și jocul nu pornește singur minarea. Auto Explore reapăsat după repornire."
+    "latestVersionCode": 96,
+    "latestVersionName": "10.5",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v10.5.apk",
+    "apkSha256": "695aa130d2741c7185a0b12ab6425c9f02353e6afbab48bfb4c171ce7ebdc6a9",
+    "changelog": "Târnăcopul se apasă aproape instant după ce bara se retrage, dacă jocul nu minează singur. Puzzle-urile se rezolvă puțin mai repede."
   }
 }
