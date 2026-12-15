@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 98,
-    "latestVersionName": "10.7",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v10.7.apk",
-    "apkSha256": "30a3c7bbdfcaf381f45b6f3101c7678daeb5168f3d61a5e1c3b84ff19146558f",
-    "changelog": "Nu mai apasă târnăcopul pe căsuța abia minată (Already geomined)."
+    "latestVersionCode": 99,
+    "latestVersionName": "10.8",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v10.8.apk",
+    "apkSha256": "f465221a6ea719b4f29ccd1758c4123465f7bcccd0e79b6e89d8beb0c4e9b729",
+    "changelog": "Nu mai rămâne blocat pe „Home Base Shield”: îl închide cu Keep On și nu mai apasă acolo."
   }
 }
