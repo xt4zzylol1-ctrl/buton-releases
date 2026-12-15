@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 101,
-    "latestVersionName": "11.0",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v11.0.apk",
-    "apkSha256": "cf1c10d3e50950c6d3dc593533648fe8fb3153511a1c141e50a2621335e004a9",
-    "changelog": "Acceptă și ofertele de 1 coin. Statistica nu mai trage în jos AppLovin din cauza reclamelor închise prin repornire."
+    "latestVersionCode": 102,
+    "latestVersionName": "11.1",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v11.1.apk",
+    "apkSha256": "8a4bf8310dee54f1c45d7cdb48bdd44987e0d01c8f784967d855c757ab568b56",
+    "changelog": "Închide singură fereastra „Already Geomined” cu „Not now” și nu mai apasă târnăcopul pe aceeași căsuță."
   }
 }
