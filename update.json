@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 96,
-    "latestVersionName": "10.5",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v10.5.apk",
-    "apkSha256": "695aa130d2741c7185a0b12ab6425c9f02353e6afbab48bfb4c171ce7ebdc6a9",
-    "changelog": "Târnăcopul se apasă aproape instant după ce bara se retrage, dacă jocul nu minează singur. Puzzle-urile se rezolvă puțin mai repede."
+    "latestVersionCode": 97,
+    "latestVersionName": "10.6",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v10.6.apk",
+    "apkSha256": "929d9fc0ba78456e950e11d5930794d78a1d9bdf69f7b020396c5c3f2f0073e1",
+    "changelog": "Nu mai apasă târnăcopul pe o căsuță deja minată (Already geomined)."
   }
 }
