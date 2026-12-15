@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 97,
-    "latestVersionName": "10.6",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v10.6.apk",
-    "apkSha256": "929d9fc0ba78456e950e11d5930794d78a1d9bdf69f7b020396c5c3f2f0073e1",
-    "changelog": "Nu mai apasă târnăcopul pe o căsuță deja minată (Already geomined)."
+    "latestVersionCode": 98,
+    "latestVersionName": "10.7",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v10.7.apk",
+    "apkSha256": "30a3c7bbdfcaf381f45b6f3101c7678daeb5168f3d61a5e1c3b84ff19146558f",
+    "changelog": "Nu mai apasă târnăcopul pe căsuța abia minată (Already geomined)."
   }
 }
