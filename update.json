@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 99,
-    "latestVersionName": "10.8",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v10.8.apk",
-    "apkSha256": "f465221a6ea719b4f29ccd1758c4123465f7bcccd0e79b6e89d8beb0c4e9b729",
-    "changelog": "Nu mai rămâne blocat pe „Home Base Shield”: îl închide cu Keep On și nu mai apasă acolo."
+    "latestVersionCode": 100,
+    "latestVersionName": "10.9",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v10.9.apk",
+    "apkSha256": "d356bc7c056d54b61e52a4036a4ab8b5b9233bee084c2932598119432d017e7d",
+    "changelog": "Iconița Home Base Shield nu mai e luată drept pătratul albastru: puzzle-urile merg din nou."
   }
 }
