@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 100,
-    "latestVersionName": "10.9",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v10.9.apk",
-    "apkSha256": "d356bc7c056d54b61e52a4036a4ab8b5b9233bee084c2932598119432d017e7d",
-    "changelog": "Iconița Home Base Shield nu mai e luată drept pătratul albastru: puzzle-urile merg din nou."
+    "latestVersionCode": 101,
+    "latestVersionName": "11.0",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v11.0.apk",
+    "apkSha256": "cf1c10d3e50950c6d3dc593533648fe8fb3153511a1c141e50a2621335e004a9",
+    "changelog": "Acceptă și ofertele de 1 coin. Statistica nu mai trage în jos AppLovin din cauza reclamelor închise prin repornire."
   }
 }
