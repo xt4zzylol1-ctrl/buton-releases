@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 110,
-    "latestVersionName": "11.9",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v11.9.apk",
-    "apkSha256": "ad6621df0948a6993857623809b61ea4de93f5ad21b025937b82ce289d697f0f",
-    "changelog": "Reparat: recunoaște iar harta când bulele aplicației stau peste butoanele de jos."
+    "latestVersionCode": 111,
+    "latestVersionName": "12.0",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v12.0.apk",
+    "apkSha256": "fc24aed9ab38e62b6a20c0dbae4cb34764361e2bf2874a9d7b59abf6d57fca58",
+    "changelog": "SentinelX: ține NFC pornit până după Rescan, ca scanarea să reușească."
   }
 }
