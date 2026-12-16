@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 104,
-    "latestVersionName": "11.3",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v11.3.apk",
-    "apkSha256": "8921d91c29534147b6533d5d2072120efeb70588e7ce416768b401182c50e910",
-    "changelog": "Când stai pe loc, la „Already Geomined” apasă „Clear tile”, rezolvă mini-jocul și minează din nou aceeași căsuță."
+    "latestVersionCode": 105,
+    "latestVersionName": "11.4",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v11.4.apk",
+    "apkSha256": "ea2a51f0d9d78dbc62f74d86ff767bc03dd491ad3673fce8115555484b84ed98",
+    "changelog": "Pornește puzzle-urile după 10 s în care harta stă pe loc și le închide mai repede când pleci."
   }
 }
