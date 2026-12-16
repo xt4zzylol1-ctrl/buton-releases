@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 106,
-    "latestVersionName": "11.5",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v11.5.apk",
-    "apkSha256": "d4a64d601709d11be737d2adf35e386aba45f69e4c0a8d44e010b280e6648320",
-    "changelog": "Reparat: aplicația nu se mai oprește când o poză a ecranului rămâne blocată."
+    "latestVersionCode": 107,
+    "latestVersionName": "11.6",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v11.6.apk",
+    "apkSha256": "1d1688ce2745ba106ebb266d768fa21476aef67432e7ef3eda75b64e98fd0f11",
+    "changelog": "„Clear tile” oprit: la „Already Geomined” apasă iar „Not now”, ca să revină reclamele."
   }
 }
