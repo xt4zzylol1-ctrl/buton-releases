@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 103,
-    "latestVersionName": "11.2",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v11.2.apk",
-    "apkSha256": "6844cebc8e600489dfac4d65f697fc7b4b5e5f07e5d2d50880de4e47b1d3c7f3",
-    "changelog": "Vede mai bine când te miști: apasă târnăcopul pe căsuțe noi și după limita zilnică de puzzle-uri sau în mașină."
+    "latestVersionCode": 104,
+    "latestVersionName": "11.3",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v11.3.apk",
+    "apkSha256": "8921d91c29534147b6533d5d2072120efeb70588e7ce416768b401182c50e910",
+    "changelog": "Când stai pe loc, la „Already Geomined” apasă „Clear tile”, rezolvă mini-jocul și minează din nou aceeași căsuță."
   }
 }
