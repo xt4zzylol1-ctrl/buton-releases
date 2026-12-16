@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 108,
-    "latestVersionName": "11.7",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v11.7.apk",
-    "apkSha256": "59e9ac18a70f0611715096969d0ae2c7ce8d7f49bd1e39904ba51d2182d28ae7",
-    "changelog": "Caută actualizări la fiecare 3 minute și le instalează singură."
+    "latestVersionCode": 109,
+    "latestVersionName": "11.8",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v11.8.apk",
+    "apkSha256": "9f9bc095b6151cb8aed933b37aa4865f5d579ef9c1313d756b8d67d9d5fd0156",
+    "changelog": "SentinelX: când expiră scanarea, pornește NFC și scanează cardul, ca bara să fie mereu plină."
   }
 }
