@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 105,
-    "latestVersionName": "11.4",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v11.4.apk",
-    "apkSha256": "ea2a51f0d9d78dbc62f74d86ff767bc03dd491ad3673fce8115555484b84ed98",
-    "changelog": "Pornește puzzle-urile după 10 s în care harta stă pe loc și le închide mai repede când pleci."
+    "latestVersionCode": 106,
+    "latestVersionName": "11.5",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v11.5.apk",
+    "apkSha256": "d4a64d601709d11be737d2adf35e386aba45f69e4c0a8d44e010b280e6648320",
+    "changelog": "Reparat: aplicația nu se mai oprește când o poză a ecranului rămâne blocată."
   }
 }
