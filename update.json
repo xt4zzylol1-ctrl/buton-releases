@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 112,
-    "latestVersionName": "12.1",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v12.1.apk",
-    "apkSha256": "674a3e03c05c5e30dc292e02e6e46fbf271351425559c8b29411192046d52881",
-    "changelog": "Recunoaște mai sigur harta (butoanele de jos)."
+    "latestVersionCode": 113,
+    "latestVersionName": "12.2",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v12.2.apk",
+    "apkSha256": "71aa6b8fcc356b642ad33a4634c9064345e916768149cb58f5a1f6507a49f1c7",
+    "changelog": "Închide reclamele AppLovin cu simbolul ▶| (stânga sus) și X-ul de după el; nu mai repornește jocul la reclamele scurte; recunoaște harta cu Auto Explore albăstrui; puzzle-urile continuă când stai pe loc cu telefonul în mână; reclamele pornesc fără sunet."
   }
 }
