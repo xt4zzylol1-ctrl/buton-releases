@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 116,
-    "latestVersionName": "12.5",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v12.5.apk",
-    "apkSha256": "4f264223ace30387727db855ddc5fe946309c7e9f90646c34a33107f75963042",
-    "changelog": "Recunoaște ▶| și când e desenat mai mare, pe fundal deschis (închide reclama cu 10-20 s mai devreme)."
+    "latestVersionCode": 117,
+    "latestVersionName": "12.6",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v12.6.apk",
+    "apkSha256": "d4676c68cbc5d0bf811e51e45ae47c3688039024d8089a5b9d55c5f63ccb2e97",
+    "changelog": "Apasă „Got it” pe ferestrele de informare ale jocului (ex. Home Base) și merge mai departe."
   }
 }
