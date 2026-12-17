@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 114,
-    "latestVersionName": "12.3",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v12.3.apk",
-    "apkSha256": "f184522d4ca769d1dfd64739f1671bd0e2b1dda357ec8b60c13c25a9b751fc21",
-    "changelog": "Recunoaște imediat reclama cu roata „Spin for your reward” și o închide fără să mai aștepte 2 minute; nu mai apasă „So close!” / „Try again” din reclame."
+    "latestVersionCode": 115,
+    "latestVersionName": "12.4",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v12.4.apk",
+    "apkSha256": "f09948613c3f67599c49c0eae54d87536b957d5d0770d25a1c99d31ee6e6a7d8",
+    "changelog": "Poze în diagnoză pentru reclamele AppLovin la care nu găsește ▶|, ca să le pot învăța."
   }
 }
