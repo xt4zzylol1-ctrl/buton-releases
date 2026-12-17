@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 115,
-    "latestVersionName": "12.4",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v12.4.apk",
-    "apkSha256": "f09948613c3f67599c49c0eae54d87536b957d5d0770d25a1c99d31ee6e6a7d8",
-    "changelog": "Poze în diagnoză pentru reclamele AppLovin la care nu găsește ▶|, ca să le pot învăța."
+    "latestVersionCode": 116,
+    "latestVersionName": "12.5",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v12.5.apk",
+    "apkSha256": "4f264223ace30387727db855ddc5fe946309c7e9f90646c34a33107f75963042",
+    "changelog": "Recunoaște ▶| și când e desenat mai mare, pe fundal deschis (închide reclama cu 10-20 s mai devreme)."
   }
 }
