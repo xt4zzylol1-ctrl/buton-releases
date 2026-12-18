@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 118,
-    "latestVersionName": "12.7",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v12.7.apk",
-    "apkSha256": "951ea4e3b762d693175bb4b41040d9be0b4ca68791473a3889847566cc1e6fed",
-    "changelog": "Nu mai deschide puzzle-urile cât timp mergi (le închidea imediat înapoi)."
+    "latestVersionCode": 119,
+    "latestVersionName": "12.8",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v12.8.apk",
+    "apkSha256": "518cc374f38f19ec42b9338e496020cd0a7c322bb099216156d1351f8e826caa",
+    "changelog": "Nu mai apasă pe marginea Home Base când caută pătratul albastru (fereastra „Home Base” nu mai apare iar și iar)."
   }
 }
