@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 119,
-    "latestVersionName": "12.8",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v12.8.apk",
-    "apkSha256": "518cc374f38f19ec42b9338e496020cd0a7c322bb099216156d1351f8e826caa",
-    "changelog": "Nu mai apasă pe marginea Home Base când caută pătratul albastru (fereastra „Home Base” nu mai apare iar și iar)."
+    "latestVersionCode": 120,
+    "latestVersionName": "12.9",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v12.9.apk",
+    "apkSha256": "28b58269c25210c9cf39acdd7827cb94939fff7ba5f24bf5313d7011f5ed287e",
+    "changelog": "Târnăcopul e apăsat imediat ce bara albastră se retrage complet (pozele sunt potrivite exact pe momentul ăsta, fără așteptarea de 0,3 s)."
   }
 }
