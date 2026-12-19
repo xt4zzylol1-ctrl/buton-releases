@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 120,
-    "latestVersionName": "12.9",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v12.9.apk",
-    "apkSha256": "28b58269c25210c9cf39acdd7827cb94939fff7ba5f24bf5313d7011f5ed287e",
-    "changelog": "Târnăcopul e apăsat imediat ce bara albastră se retrage complet (pozele sunt potrivite exact pe momentul ăsta, fără așteptarea de 0,3 s)."
+    "latestVersionCode": 121,
+    "latestVersionName": "13.0",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.0.apk",
+    "apkSha256": "b1c6d8ffcf13e2c639f39c1c583dfe396eb0872f91ae34caf73e04e2ef36e18d",
+    "changelog": "Măsoară cât de repede se schimbă căsuțele la puzzle-ul „Tap The Pair”, ca să-l pot face să meargă mai bine."
   }
 }
