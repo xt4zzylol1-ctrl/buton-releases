@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 121,
-    "latestVersionName": "13.0",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.0.apk",
-    "apkSha256": "b1c6d8ffcf13e2c639f39c1c583dfe396eb0872f91ae34caf73e04e2ef36e18d",
-    "changelog": "Măsoară cât de repede se schimbă căsuțele la puzzle-ul „Tap The Pair”, ca să-l pot face să meargă mai bine."
+    "latestVersionCode": 122,
+    "latestVersionName": "13.1",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.1.apk",
+    "apkSha256": "ee85001769175bdfd410036044e0b640974abf085610db236e3024b416dcae79",
+    "changelog": "„Tap The Pair”: nu se mai blochează când aceeași pereche apare iar pe același loc (aștepta un minut și închidea puzzle-ul)."
   }
 }
