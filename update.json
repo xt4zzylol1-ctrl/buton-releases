@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 122,
-    "latestVersionName": "13.1",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.1.apk",
-    "apkSha256": "ee85001769175bdfd410036044e0b640974abf085610db236e3024b416dcae79",
-    "changelog": "„Tap The Pair”: nu se mai blochează când aceeași pereche apare iar pe același loc (aștepta un minut și închidea puzzle-ul)."
+    "latestVersionCode": 123,
+    "latestVersionName": "13.2",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.2.apk",
+    "apkSha256": "26a52f4bcff97caf4a713652f72fd42cfb174ad084ccf8f69cc8a00ffca73f87",
+    "changelog": "Pagina de magazin (Joybuy/Amazon) deschisă de reclamele Fyber se închide imediat cu X-ul ei de jos."
   }
 }
