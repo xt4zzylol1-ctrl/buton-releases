@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 124,
-    "latestVersionName": "13.3",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.3.apk",
-    "apkSha256": "a66044636e894cd9247bf087cadf791a215ab5ce357f74459cdc6b3a289316cf",
-    "changelog": "Apasă singură „Not now” pe fereastra „item found” și merge mai departe."
+    "latestVersionCode": 125,
+    "latestVersionName": "13.4",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.4.apk",
+    "apkSha256": "48f520f9fb3e3c4a9bdeb1eaca2f10c195cf80c265373e9ddb6de8949b5afb44",
+    "changelog": "Apasă mai exact pătratul tău de pe hartă și nu mai rămâne fără puzzle-uri lângă baza de acasă."
   }
 }
