@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 125,
-    "latestVersionName": "13.4",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.4.apk",
-    "apkSha256": "48f520f9fb3e3c4a9bdeb1eaca2f10c195cf80c265373e9ddb6de8949b5afb44",
-    "changelog": "Apasă mai exact pătratul tău de pe hartă și nu mai rămâne fără puzzle-uri lângă baza de acasă."
+    "latestVersionCode": 126,
+    "latestVersionName": "13.5",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.5.apk",
+    "apkSha256": "dab474bf294e75e788fb1363b006a5a932079cd5a692e5c52c1f63b43b6d0852",
+    "changelog": "Reclamele Unity după „Google Play”: nu mai apasă Înapoi înainte de 11 s (pierdeau recompensa)."
   }
 }
