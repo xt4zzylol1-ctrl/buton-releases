@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 126,
-    "latestVersionName": "13.5",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.5.apk",
-    "apkSha256": "dab474bf294e75e788fb1363b006a5a932079cd5a692e5c52c1f63b43b6d0852",
-    "changelog": "Reclamele Unity după „Google Play”: nu mai apasă Înapoi înainte de 11 s (pierdeau recompensa)."
+    "latestVersionCode": 127,
+    "latestVersionName": "13.6",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.6.apk",
+    "apkSha256": "c7eadbb2387a4b516d348275e2d644110a23ec3b7d43789c9a41654ffc7fa2b8",
+    "changelog": "SentinelX: cere scanarea cardului când nu se citește singur și nu mai apasă altceva pe hartă în timpul scanării."
   }
 }
