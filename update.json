@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 131,
-    "latestVersionName": "14.0",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v14.0.apk",
-    "apkSha256": "60c4f58248afc457fad03b7516c784d626b20b85e4a7f9bc787aad7d9650a87e",
-    "changelog": "Butonul UPDATE vede imediat versiunea nouă (nu mai așteaptă cele 5 minute de cache GitHub)."
+    "latestVersionCode": 132,
+    "latestVersionName": "14.1",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v14.1.apk",
+    "apkSha256": "14080b3a53e99e5c1c4676937973f3da18febb74f85ce006c25dc99b03f3eb82",
+    "changelog": "Paznic nou: primești o notificare când Butonul stă, cu motivul. Jurnalul explică orice pauză și nu mai pierde rânduri."
   }
 }
