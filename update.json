@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 129,
-    "latestVersionName": "13.8",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.8.apk",
-    "apkSha256": "ae6bdc46d583fb5b6ce2d2018d0382f03a8595f6ab7b360a2f33683da1399a22",
-    "changelog": "Reclamele AppLovin cu numărătoare scurtă jos-stânga nu mai sunt repornite: se așteaptă recompensa."
+    "latestVersionCode": 130,
+    "latestVersionName": "13.9",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.9.apk",
+    "apkSha256": "fd6cec841f4cac34cfd7142d778d632005c9835fd8a92c3e02582ce053424c8e",
+    "changelog": "Reparat: după oprirea la captcha sau la limita zilnică, o apăsare pe butonul rotund pornește din nou totul."
   }
 }
