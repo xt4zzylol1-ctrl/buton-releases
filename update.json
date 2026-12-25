@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 127,
-    "latestVersionName": "13.6",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.6.apk",
-    "apkSha256": "c7eadbb2387a4b516d348275e2d644110a23ec3b7d43789c9a41654ffc7fa2b8",
-    "changelog": "SentinelX: cere scanarea cardului când nu se citește singur și nu mai apasă altceva pe hartă în timpul scanării."
+    "latestVersionCode": 128,
+    "latestVersionName": "13.7",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.7.apk",
+    "apkSha256": "2496b517dd0d9a489392cef977f61c12a953fdfa9a4e919586168c6c20dc063c",
+    "changelog": "Când jocul cere captcha sau anunță limita zilnică, Butonul se oprește și blochează telefonul (două comutatoare în aplicație)."
   }
 }
