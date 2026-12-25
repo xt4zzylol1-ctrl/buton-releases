@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 130,
-    "latestVersionName": "13.9",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.9.apk",
-    "apkSha256": "fd6cec841f4cac34cfd7142d778d632005c9835fd8a92c3e02582ce053424c8e",
-    "changelog": "Reparat: după oprirea la captcha sau la limita zilnică, o apăsare pe butonul rotund pornește din nou totul."
+    "latestVersionCode": 131,
+    "latestVersionName": "14.0",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v14.0.apk",
+    "apkSha256": "60c4f58248afc457fad03b7516c784d626b20b85e4a7f9bc787aad7d9650a87e",
+    "changelog": "Butonul UPDATE vede imediat versiunea nouă (nu mai așteaptă cele 5 minute de cache GitHub)."
   }
 }
