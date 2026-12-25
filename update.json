@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 128,
-    "latestVersionName": "13.7",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.7.apk",
-    "apkSha256": "2496b517dd0d9a489392cef977f61c12a953fdfa9a4e919586168c6c20dc063c",
-    "changelog": "Când jocul cere captcha sau anunță limita zilnică, Butonul se oprește și blochează telefonul (două comutatoare în aplicație)."
+    "latestVersionCode": 129,
+    "latestVersionName": "13.8",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v13.8.apk",
+    "apkSha256": "ae6bdc46d583fb5b6ce2d2018d0382f03a8595f6ab7b360a2f33683da1399a22",
+    "changelog": "Reclamele AppLovin cu numărătoare scurtă jos-stânga nu mai sunt repornite: se așteaptă recompensa."
   }
 }
