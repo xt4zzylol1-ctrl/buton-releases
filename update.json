@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 133,
-    "latestVersionName": "14.2",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v14.2.apk",
-    "apkSha256": "54a1083d3e6a46dbfd5c42d812911fd1847471d30f29cdb46a70ee66c097ab25",
-    "changelog": "Reclamele AppLovin (Food Hunt) nu mai stau minute întregi: apasă „▶| Google Play” din stânga sus. Fyber nu mai ia sigla drept X. Paznicul te anunță când Butonul stă."
+    "latestVersionCode": 134,
+    "latestVersionName": "14.3",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v14.3.apk",
+    "apkSha256": "c7c81b3097dbc83b18fda6673b3213e5fa4e31cf1146cf7e22509caa16ce8c0f",
+    "changelog": "Apasă singur „Not now” la ferestrele cu iteme: „Mining Helmet Expiring”, orice alt item „Expiring” și „Item found”."
   }
 }
