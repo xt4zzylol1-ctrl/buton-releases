@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 134,
-    "latestVersionName": "14.3",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v14.3.apk",
-    "apkSha256": "c7c81b3097dbc83b18fda6673b3213e5fa4e31cf1146cf7e22509caa16ce8c0f",
-    "changelog": "Apasă singur „Not now” la ferestrele cu iteme: „Mining Helmet Expiring”, orice alt item „Expiring” și „Item found”."
+    "latestVersionCode": 135,
+    "latestVersionName": "14.4",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v14.4.apk",
+    "apkSha256": "68b36464dc67d72ea4ee18cd533b9e6b3d9ada48949b32c16e23253ec52451c7",
+    "changelog": "Când pornești Butonul, deschide singur jocul COIN. La fereastra „Clear Home Base” (bonusul se resetează) apasă „Yes” și merge mai departe."
   }
 }
