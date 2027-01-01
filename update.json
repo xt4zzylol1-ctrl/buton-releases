@@ -1,9 +1,9 @@
 {
   "update": {
-    "latestVersionCode": 135,
-    "latestVersionName": "14.4",
-    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v14.4.apk",
-    "apkSha256": "68b36464dc67d72ea4ee18cd533b9e6b3d9ada48949b32c16e23253ec52451c7",
-    "changelog": "Când pornești Butonul, deschide singur jocul COIN. La fereastra „Clear Home Base” (bonusul se resetează) apasă „Yes” și merge mai departe."
+    "latestVersionCode": 136,
+    "latestVersionName": "14.5",
+    "apkUrl": "https://raw.githubusercontent.com/xt4zzylol1-ctrl/buton-releases/main/apk/ButonOverlay-v14.5.apk",
+    "apkSha256": "f602f09ffd8d13a8f2e0f2a78e2bd0fc69aa9b0a6778dab7ce18d7c205185aa4",
+    "changelog": "Buton nou pe ecran, „✕ ÎNCHIDE”: îl atingi de două ori și aplicația se închide cu totul. Opțiune nouă, „Blochează butoanele pe loc”: țintele și butoanele rămân unde le-ai pus."
   }
 }
